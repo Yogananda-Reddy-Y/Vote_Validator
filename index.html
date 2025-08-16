@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vote Validation</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="container" class="container">
+        <h1>Vote Validator</h1>
+        <div class="inputclasses">
+            <label for="name">Name : </label>
+            <input id="name" type="text" placeholder="Enter your name">
+            
+        </div>
+        <div class="inputclasses">
+            <label for="dob">DOB : </label>
+            <input id="dob" type="date" placeholder="Enter DOB">
+        </div>
+        <button onclick="clicked()">Validate</button>
+        <h2 id="age_display"></h2>
+        <h2 id="valid_or_not"></h2>
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+</html>
